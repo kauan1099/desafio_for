@@ -1,0 +1,31 @@
+<script>
+    /*
+    Problema: Viagem
+    Considere que uma família foi viajar e, entre cada parada, percorreu a seguinte quilometragem:
+    let distancias = [100, 130, 180, 150];
+    Calcule a quilometragem total da viagem e também quantos quilômetros foram viajados por hora, considerando que a viagem demorou 10 horas.
+
+    */
+
+    //Entrada
+
+    let distancias = [100, 130, 180, 150];
+    let tempo = 10;
+
+    //Processamento
+
+    let quilometragemTotal = 0;
+    for (let i = 0; i < distancias.length; i++) {
+        quilometragemTotal += distancias[i];
+    }
+
+    let distanciaPorHora = quilometragemTotal / tempo;
+
+    //Saída
+
+    alert("a viagem teve extensão de " + quilometragemTotal + " Km e a distância por hora foi de " + distanciaPorHora + " Km");
+
+    /*
+    A viagem teve extensão total de 560 Km e a distância percorrida por hora foi de 56 Km.
+    */
+</script>

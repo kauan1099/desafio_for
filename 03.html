@@ -1,0 +1,29 @@
+<script>
+    /*
+    Filtrando Cidades da Lista
+    Considere a seguinte lista de cidades: ["Recife", "Salvador", "Rio de Janeiro", "São Paulo", "Manaus"].
+    Peça para o usuário para digitar uma letra. 
+    Usando for...of, crie um novo array contendo apenas as cidades da lista original que começam com a letra informada pelo usuário.
+    Ao final, exiba o novo array com as cidades que atenderam a condição estabelecida.
+    */
+
+   //Entrada
+
+    let letra = prompt("Digite uma letra para filtrar as cidades que começam com essa letra:");
+    let cidades = ["Recife", "Salvador", "Rio de Janeiro", "São Paulo", "Manaus"];
+    let filtradas = [];
+
+    //Processamento
+
+    for (let i = 0; i < cidades.length; i++) {
+        if (cidades[i][0].toLowerCase() === letra.toLowerCase()) {
+            filtradas.push(cidades[i]);
+        }
+    }
+
+    //Saída
+
+    alert("cidades que começam com " + letra + ": " + filtradas.join(", "));
+
+</script>
+</script>
